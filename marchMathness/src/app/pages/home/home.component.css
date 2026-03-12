@@ -1,0 +1,84 @@
+
+.team {
+    display: flex;
+    justify-content: space-between;
+}
+.cardcontainer{
+    border: 2px solid black;
+    border-radius: 5px;
+    width:600px;
+    height:200px;
+    margin-top:5%;
+    margin-bottom:5%;
+    margin-left:auto;
+    margin-right:auto;
+    position:relative;
+    align-content: stretch;
+    display:flex;
+    background-color: lightgray;
+}
+.cardimage-left{
+    margin: auto;
+    max-width:25%;
+    width:25%;
+    height:50%;
+    border:2px solid black;
+    border-radius: 5px;
+    /* overflow:hidden; */
+    margin-right: 10px;
+    display:flex;
+    /* border-bottom-left-radius: 5px;
+    border-top-left-radius: 5px; */
+}
+.cardimage-right{
+    margin: auto;
+    max-width:25%;
+    width:25%;
+    height:50%;
+    border:2px solid black;
+    border-radius: 5px;
+    /* overflow:hidden; */
+    margin-left: 10px;
+    display:flex;
+    /* border-bottom-right-radius: 5px;
+    border-top-right-radius: 5px; */
+}
+.card-deck {
+    background-color: #015BB9 ;
+}
+.image{
+    width:100%;
+}
+.notimage{
+    width:35%;
+    /* background-color:lightgray; */
+    float:flex;
+    display: block;
+    margin-left: none;
+}
+.title{
+    display:block;
+    margin-bottom:0px;
+    text-align: center;
+    font-size:18px;
+    color:black;
+    text-decoration: underline;
+}
+.record{
+    display:block;
+    text-align: center;
+    margin-bottom: 0px;
+    font-size:14px;
+    color:black;
+}
+
+.stats {
+    margin: auto;
+    width: 75%;
+}
+
+@media (max-width: 770px) {                  
+    .conf_logo, .info {
+       display: none;
+    }
+ }

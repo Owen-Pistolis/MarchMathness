@@ -1,0 +1,358 @@
+CBB Basketball Rankings
+1 Baylor B12
+2 Gonzaga WCC
+3 Duke ACC
+4 Villanova BE
+5 Kansas B12
+6 Texas Tech B12
+7 Wisconsin B10
+8 West Virginia B12
+9 Texas B12
+10 Ohio St. B10
+11 Kentucky SEC
+12 Iowa B10
+13 Creighton BE
+14 Louisville ACC
+15 Michigan St. B10
+16 Virginia ACC
+17 Michigan B10
+18 Illinois B10
+19 Florida St. ACC
+20 Tennessee SEC
+21 Oregon P12
+22 Houston Amer
+23 North Carolina ACC
+24 Florida SEC
+25 Purdue B10
+26 Indiana B10
+27 Rutgers B10
+28 UCLA P12
+29 Syracuse ACC
+30 Virginia Tech ACC
+31 Oklahoma B12
+32 Stanford P12
+33 Oklahoma St. B12
+34 Marquette BE
+35 Minnesota B10
+36 Arizona St. P12
+37 LSU SEC
+38 Arizona P12
+39 Memphis Amer
+40 Clemson ACC
+41 Miami FL ACC
+42 Mississippi SEC
+43 Connecticut BE
+44 San Diego St. MWC
+45 Saint Louis A10
+46 Alabama SEC
+47 Loyola Chicago MVC
+48 USC P12
+49 Dayton A10
+50 Seton Hall BE
+51 Maryland B10
+52 Utah P12
+53 TCU B12
+54 Arkansas SEC
+55 N.C. State ACC
+56 Butler BE
+57 SMU Amer
+58 Missouri SEC
+59 Cincinnati Amer
+60 South Carolina SEC
+61 Colorado P12
+62 Richmond A10
+63 Providence BE
+64 Penn St. B10
+65 Xavier BE
+66 Auburn SEC
+67 Iowa St. B12
+68 Texas A&M SEC
+69 Utah St. MWC
+70 Northwestern B10
+71 Saint Mary's WCC
+72 St. John's BE
+73 Georgia Tech ACC
+74 Wichita St. Amer
+75 Washington P12
+76 St. Bonaventure A10
+77 Northern Iowa MVC
+78 Mississippi St. SEC
+79 Furman SC
+80 Davidson A10
+81 Western Kentucky CUSA
+82 San Francisco WCC
+83 Pittsburgh ACC
+84 Duquesne A10
+85 DePaul BE
+86 Georgetown BE
+87 Vermont AE
+88 South Florida Amer
+89 BYU WCC
+90 Murray St. OVC
+91 Tulsa Amer
+92 Georgia SEC
+93 UNC Greensboro SC
+94 Belmont OVC
+95 South Dakota St. Sum
+96 Marshall CUSA
+97 VCU A10
+98 Rhode Island A10
+99 Old Dominion CUSA
+100 Notre Dame ACC
+101 Yale Ivy
+102 Pepperdine WCC
+103 North Texas CUSA
+104 New Mexico St. WAC
+105 Boise St. MWC
+106 Boston College ACC
+107 Santa Clara WCC
+108 Georgia St. SB
+109 Louisiana Tech CUSA
+110 Oregon St. P12
+111 Wright St. Horz
+112 George Mason A10
+113 Kansas St. B12
+114 UCF Amer
+115 Winthrop BSth
+116 UAB CUSA
+117 Colorado St. MWC
+118 Nebraska B10
+119 California P12
+120 UNLV MWC
+121 Nevada MWC
+122 Buffalo MAC
+123 Pacific WCC
+124 East Carolina Amer
+125 Massachusetts A10
+126 Vanderbilt SEC
+127 Bradley MVC
+128 UC Santa Barbara BW
+129 UC Irvine BW
+130 Wake Forest ACC
+131 Ohio MAC
+132 Little Rock SB
+133 Toledo MAC
+134 Indiana St. MVC
+135 Texas St. SB
+136 Washington St. P12
+137 Siena MAAC
+138 Austin Peay OVC
+139 Princeton Ivy
+140 Eastern Washington BSky
+141 Wofford SC
+142 Akron MAC
+143 Colgate Pat
+144 Stephen F. Austin Slnd
+145 UTSA CUSA
+146 Loyola Marymount WCC
+147 Valparaiso MVC
+148 Hofstra CAA
+149 San Diego WCC
+150 Fresno St. MWC
+151 La Salle A10
+152 Eastern Michigan MAC
+153 Abilene Christian Slnd
+154 Temple Amer
+155 Montana BSky
+156 Chattanooga SC
+157 Drake MVC
+158 Louisiana SB
+159 UT Arlington SB
+160 Saint Joseph's A10
+161 Middle Tennessee CUSA
+162 Liberty ASun
+163 Grand Canyon WAC
+164 Ball St. MAC
+165 Bowling Green MAC
+166 Fordham A10
+167 Harvard Ivy
+168 Eastern Illinois OVC
+169 East Tennessee St. SC
+170 Northeastern CAA
+171 Coastal Carolina SB
+172 Missouri St. MVC
+173 Lipscomb ASun
+174 Charlotte CUSA
+175 Miami OH MAC
+176 Charleston CAA
+177 Boston University Pat
+178 Kent St. MAC
+179 North Dakota St. Sum
+180 Youngstown St. Horz
+181 Northern Colorado BSky
+182 Monmouth MAAC
+183 Nebraska Omaha Sum
+184 Saint Peter's MAAC
+185 Southern Illinois MVC
+186 UC San Diego BW
+187 UC Davis BW
+188 Cal St. Bakersfield BW
+189 Navy Pat
+190 Southern Utah BSky
+191 FIU CUSA
+192 UTEP CUSA
+193 George Washington A10
+194 Illinois St. MVC
+195 Appalachian St. SB
+196 Cornell Ivy
+197 Northern Kentucky Horz
+198 Wyoming MWC
+199 Towson CAA
+200 Western Carolina SC
+201 Oral Roberts Sum
+202 Tulane Amer
+203 Drexel CAA
+204 Purdue Fort Wayne Horz
+205 South Dakota Sum
+206 NJIT AE
+207 UNC Asheville BSth
+208 Penn Ivy
+209 Elon CAA
+210 South Alabama SB
+211 Mercer SC
+212 Detroit Horz
+213 New Hampshire AE
+214 Cleveland St. Horz
+215 Northern Illinois MAC
+216 UC Riverside BW
+217 Eastern Kentucky OVC
+218 Long Beach St. BW
+219 New Mexico MWC
+220 Arkansas St. SB
+221 Delaware CAA
+222 Stetson ASun
+223 Central Michigan MAC
+224 Florida Atlantic CUSA
+225 Air Force MWC
+226 Canisius MAAC
+227 Montana St. BSky
+228 Brown Ivy
+229 Lafayette Pat
+230 Robert Morris Horz
+231 Fairleigh Dickinson NEC
+232 Norfolk St. MEAC
+233 Hawaii BW
+234 UMBC AE
+235 Sacramento St. BSky
+236 St. Francis PA NEC
+237 UT Rio Grande Valley WAC
+238 Georgia Southern SB
+239 UNC Wilmington CAA
+240 Bucknell Pat
+241 Portland WCC
+242 Marist MAAC
+243 North Alabama ASun
+244 UMass Lowell AE
+245 Lamar Slnd
+246 Stony Brook AE
+247 North Dakota Sum
+248 USC Upstate BSth
+249 Gardner Webb BSth
+250 IUPUI Horz
+251 Western Michigan MAC
+252 Niagara MAAC
+253 Campbell BSth
+254 Florida Gulf Coast ASun
+255 Loyola MD Pat
+256 Howard MEAC
+257 Central Arkansas Slnd
+258 Texas Southern SWAC
+259 Fairfield MAAC
+260 Rice CUSA
+261 American Pat
+262 Mount St. Mary's NEC
+263 Southern SWAC
+264 Charleston Southern BSth
+265 Green Bay Horz
+266 San Jose St. MWC
+267 Troy SB
+268 Northwestern St. Slnd
+269 Evansville MVC
+270 James Madison CAA
+271 Iona MAAC
+272 Army Pat
+273 Manhattan MAAC
+274 Weber St. BSky
+275 Wagner NEC
+276 Southern Miss CUSA
+277 Quinnipiac MAAC
+278 Nicholls St. Slnd
+279 VMI SC
+280 LIU NEC
+281 UMKC Sum
+282 North Florida ASun
+283 Portland St. BSky
+284 Tennessee St. OVC
+285 Oakland Horz
+286 Northern Arizona BSky
+287 Milwaukee Horz
+288 Rider MAAC
+289 William & Mary CAA
+290 Sam Houston St. Slnd
+291 Bellarmine ASun
+292 Louisiana Monroe SB
+293 Denver Sum
+294 Lehigh Pat
+295 Jacksonville St. OVC
+296 Illinois Chicago Horz
+297 North Carolina Central MEAC
+298 Cal Baptist WAC
+299 Albany AE
+300 Idaho St. BSky
+301 Merrimack NEC
+302 High Point BSth
+303 Columbia Ivy
+304 Hartford AE
+305 Jackson St. SWAC
+306 Radford BSth
+307 Dartmouth Ivy
+308 Bryant NEC
+309 North Carolina A&T MEAC
+310 Texas A&M Corpus Chris Slnd
+311 Jacksonville ASun
+312 Tennessee Tech OVC
+313 New Orleans Slnd
+314 Utah Valley WAC
+315 Cal St. Northridge BW
+316 McNeese St. Slnd
+317 Morehead St. OVC
+318 Prairie View A&M SWAC
+319 Seattle WAC
+320 Florida A&M MEAC
+321 Dixie St. WAC
+322 Southeastern Louisiana Slnd
+323 Cal Poly BW
+324 Sacred Heart NEC
+325 St. Francis NY NEC
+326 Cal St. Fullerton BW
+327 Samford SC
+328 Longwood BSth
+329 The Citadel SC
+330 Grambling St. SWAC
+331 Morgan St. MEAC
+332 Central Connecticut NEC
+333 SIU Edwardsville OVC
+334 Idaho BSky
+335 Tarleton St. WAC
+336 Alcorn St. SWAC
+337 Hampton BSth
+338 Tennessee Martin OVC
+339 Maine AE
+340 Coppin St. MEAC
+341 Southeast Missouri St. OVC
+342 Presbyterian BSth
+343 Alabama A&M SWAC
+344 Holy Cross Pat
+345 Kennesaw St. ASun
+346 Incarnate Word Slnd
+347 Western Illinois Sum
+348 Delaware St. MEAC
+349 Houston Baptist Slnd
+350 Binghamton AE
+351 Bethune Cookman MEAC
+352 Alabama St. SWAC
+353 Arkansas Pine Bluff SWAC
+354 Chicago St. WAC
+355 South Carolina St. MEAC
+356 Maryland Eastern Shore MEAC
+357 Mississippi Valley St. SWAC

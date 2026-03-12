@@ -1,0 +1,14 @@
+.jumbotron {
+    background-color: #015BB9;
+    color: white;
+    font-family: 'IBM Plex Sans', sans-serif;
+    padding-bottom: 1rem;
+}
+
+.btn {
+    margin: .25rem;
+}
+
+#header {
+    font-size: 5rem;
+}

@@ -1,0 +1,88 @@
+<app-nav></app-nav>
+<div class="container">
+    <div class="form">
+        <form [formGroup]="hhForm" (ngSubmit)="compare()">
+            <div class="row">
+                <div class="col">
+                    <input type="text" list="firstTeam" formControlName="firstTeam" name="formFirstTeam" class="form-control" pattern="[a-zA-Z.'&]*" placeholder="First Team">
+                </div>
+                <div class="col">
+                    <input type="text" list="secondTeam" formControlName="secondTeam" name="formSecondTeam" class="form-control" pattern="[a-zA-Z.'&]*" placeholder="Second Team">
+                </div>
+                <div class="col-md-2">
+                    <button type="submit" class="btn btn-primary">Compare</button>
+                </div>
+            </div>
+            <datalist id="firstTeam">
+                <option *ngFor="let team of teams" value="{{team.name}}">{{team.name}}</option>
+            </datalist>
+            <datalist id="secondTeam">
+                <option *ngFor="let team of teams" value="{{team.name}}">{{team.name}}</option>
+            </datalist>
+        </form>
+    </div>
+    <div *ngIf="firstTeam != null && secondTeam != null" class="content container">
+        <div class="row d-flex justify-content-center">
+        <h4 class="title"><b>{{firstTeam.name}} vs. {{secondTeam.name}}</b></h4>
+        </div>
+        <div class="row">
+            <div class="col">
+                <div class="d-flex flex-column align-items-center justify-content-center">
+                    <p class="card-title"><b>{{firstTeam.name}}</b></p>
+                    <p class="card-text record"><b>{{getStringConference(firstTeam.conference)}}<span *ngIf="firstTeam.auto"> Champions</span></b></p>
+                    <p *ngIf="firstTeam.proj_seed" class="card-text record">Projected <b>#{{firstTeam.proj_seed}}</b> Seed - {{getStringRegion(firstTeam.proj_reg)}} Region</p>
+                    <p *ngIf="firstTeam.first_four" class="card-text record"><b>First Four</b></p>
+                </div>
+                <div class="d-flex align-items-center justify-content-center">
+                    <img class="card-img-left" src="assets/teams/{{firstTeam.name}}.gif" alt="First Team Logo">
+                </div>
+            </div>
+            <div class="col" id="stats">
+                    <div class="d-flex flex-column align-items-center stats">
+                        <p class="card-text record">{{firstTeam.adjo}}<b> Average PPG </b>{{secondTeam.adjo}}</p>
+                        <p class="card-text record">{{firstTeam.adjd}}<b> Average PPG Allowed </b>{{secondTeam.adjd}}</p>
+                        <p class="card-text record">{{firstTeam.adjem}}<b> PPG Difference </b>{{secondTeam.adjem}}</p>
+                        <p class="card-text record">{{firstTeam.wins}} - {{firstTeam.losses}}<b> Record </b>{{secondTeam.wins}} - {{secondTeam.losses}}</p>
+                        <p class="card-text record">{{firstTeam.rank}}<b> Rank </b>{{secondTeam.rank}}</p>
+                    </div>
+            </div>
+            <div class="col">
+                <div class="d-flex flex-column align-items-center justify-content-center">
+                    <p class="card-title"><b>{{secondTeam.name}}</b></p>
+                    <p class="card-text record"><b>{{getStringConference(secondTeam.conference)}}<span *ngIf="secondTeam.auto"> Champions</span></b></p>
+                    <p *ngIf="secondTeam.proj_seed" class="card-text record">Projected <b>#{{secondTeam.proj_seed}}</b> Seed - {{getStringRegion(secondTeam.proj_reg)}} Region</p>
+                    <p *ngIf="secondTeam.first_four" class="card-text record"><b>First Four</b></p>
+                </div>
+                <div class="d-flex align-items-center justify-content-center">
+                    <img src="assets/teams/{{secondTeam.name}}.gif" alt="Second Team Logo">
+                </div>
+            </div>
+        </div>
+    </div>
+    <div *ngIf="firstTeam != null && secondTeam != null" class="content">
+        <div *ngIf="getWinner() > 50">
+            <div class="progress">
+                <div class="progress-bar" role="progressbar" [ngStyle]="{'width': percent}" aria-valuenow="{{getWinner()}}" aria-valuemin="0" aria-valuemax="100">{{firstTeam.name}}</div>
+                <div class="progress-bar bg-warning" role="progressbar" [ngStyle]="{'width': percentOpposite}" aria-valuenow="{{100 - getWinner()}}" aria-valuemin="0" aria-valuemax="100">{{secondTeam.name}}</div>
+            </div>
+        </div>
+        <div *ngIf="getWinner() < 50">
+            <div class="progress">
+                <div class="progress-bar" role="progressbar" [ngStyle]="{'width': percentOpposite}" aria-valuenow="{{100 - getWinner()}}" aria-valuemin="0" aria-valuemax="100">{{firstTeam.name}}</div>
+                <div class="progress-bar bg-warning" role="progressbar" [ngStyle]="{'width': percent}" aria-valuenow="{{getWinner()}}" aria-valuemin="0" aria-valuemax="100">{{secondTeam.name}}</div>
+            </div>
+        </div>
+    </div>
+    <div *ngIf="firstTeam != null && secondTeam != null" class="content d-flex align-items-center justify-content-center">
+        <div *ngIf="getWinner() > 50" class="winner">
+            <h3>Projected winner: <p class="text-success">{{firstTeam.name}}</p></h3>
+            <img height="100px" width="150px" src="assets/teams/{{firstTeam.name}}.gif" alt="winner">
+            <p>Confidence: {{getWinner() | number:'1.1-2'}}%</p>
+        </div>
+        <div *ngIf="getWinner() < 50" class="winner">
+            <h3>Projected winner: <p class="text-success">{{secondTeam.name}}</p></h3>
+            <img height="100px" width="150px" src="assets/teams/{{secondTeam.name}}.gif" alt="winner">
+            <p>Confidence: {{(100 - getWinner()) | number:'1.1-2'}}%</p>
+        </div>
+    </div>
+</div>

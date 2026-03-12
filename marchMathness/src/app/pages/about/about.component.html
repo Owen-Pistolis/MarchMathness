@@ -1,0 +1,66 @@
+<app-nav></app-nav>
+<div class="d-flex justify-content-center">
+<div class="container">
+<h1 class>About</h1>
+<p class="font-weight-normal">March Mathness is a tool that uses NCAA Division I College Basketball data from KenPom.com to make predictions on the outcome of games, as well as predict which teams will make 
+    the NCAA Division I Men’s Basketball Tournament field of 68 teams at the end of the current season.  
+</p>
+<h2>Data Source</h2>
+<p>Many companies such as the Associated Press, ESPN, CBS, and Fox Sports generate their own rankings for college basketball, so why use KenPom data to make predictions?  In fact,
+     most people who aren't avid college basketball nerds have probably never even heard of KenPom, so why would we intentionally use it?  The answer lies in how the team rankings are derived.
+</p>
+<p>
+    The traditional method of comparing college basketball teams involves having a board of important members of the college basketball media, or of coaches, then polling that board.  For example, 
+    perhaps the most popular ranking system is among a board of press members for the Associated Press (hence why it's called the AP Poll).  While the board members are almost always able
+    to get a fairly accurate idea of who is better than who amongst the best teams, human error and personal bias can certainly impact a voters decision when creating a poll.  The other limitation
+    is often times these traditional polls are only voted for a certain subset of teams.  For example, the AP Poll only ranks the top 25 teams in NCAA Division I basketball.  However, there are 
+    356 teams in the entire league.  This makes it almost impossible to compare two teams in smaller conferences who almost never crack the top 25.</p>
+<p>
+    KenPom's method of comparing college basketball teams is objective, which means ratings from every team can be derived from game stats and the outcomes of each game played.  This means that 
+    instead of having a board sitting around watching pointless games to make a poll, a computer program can take care of it all for you with the push of a button.  This also means there won't be any
+    human error, since the computer program can't give extra votes to a team just because they graduated from there.  Finally, this means there will be rankings for all 356 teams in the league, which solves 
+    the problem of not being able to compare two bad teams.  While the specific algorithm is classified, it involves statistics such as points per game scored/points per game allowed, conference and non conference victories,
+    margins of victories, and of course, luck.  Is it perfect every time?  No, but niether is the AP Poll.  The benefit is from having an objective way to get an idea of where any team stands in comparison to other teams in the league.  KenPom is also recognized as the industry leader in college basketball metrics by several metrics 
+    websites, and the college basketball reddit community.
+    A link to KenPom's current season polls along with team data can be found <a href="https://kenpom.com/">here</a>, 
+    and for more information on how that data is derived, click <a href="https://kenpom.com/blog/ratings-explanation/">here</a>
+</p>
+<h3>How Often is Data Updated?</h3>
+<p>Data will be updated every couple of days once the season begins, in about the same frequency as KenPom is updated.</p>
+<h2>Building the Field</h2>
+<h3>Who's going to the Big Dance?</h3>
+<p>
+    Before understanding how the projected tournament field is generated, it's important to remember how the NCAA Division I Men's Basketball Tournament works.  In summary, the tournament is 
+    comprised of 68 teams in the league, as they all compete for the NCAA Division I Men's Basketball Championship.  32 of 68 teams in the field are made up by 32 automatic bids, given to the champion of 
+    each conference's tournament.  Each conference's tournament usually takes place in February, and is comprised of every team in the conference.  The other 36 teams in the field are made up by 36 
+    automatic bids, which are given out to the best 36 teams left who didn't win their conference, decided on by the NCAA Selection Comittee.  The important thing to remember here is it's not the best 68
+    teams that make the field - it's the best team in each conference, plus the 36 next best teams.  
+</p>
+<p>
+    This means that at the time I write this, Stephen F. Austin, the 149th best team on KenPom but Projected Southland Conference Champion, would be projected to get in, but Missouri, the 
+    59th best team on KenPom, would not be.  When building the projected field, March Mathness uses the currently ranked best team in each conference to determine who gets the 32 auto bids, and then 
+    the top 36 remaining teams on KenPom to fill the additional at large bids.
+</p>
+<h3>Determining Seeds</h3>
+<p>The best part about the NCAA Division I Men's Basketball Tournament is when a lower seed beats a higher seed.  This is why it's often referred to as March Madness.  The seeding of the 
+    projected bracket is designed to give you a rough idea of about where teams will be seeded in the bracket.  Since the NCAA Selection Comittee essentially decides the seeding of the whole field on the last 
+    weekend before the tournament, it's impossible to know for sure which exact regions, seeds, and opponents will play eachother.  However, we can get a rough idea based on their KenPom ranking.
+</p>
+<p>The NCAA Division I Men's Basketball Tournament is made up of four regions, with teams seeded from 1 - 16.  The champion from each region competes in what's known as the Final Four, which is where 
+    the national semi final and final games of the tournament are played.  But wait - if each region is seeded from 1 - 16, and there are four regions, how are there 68 teams and not 64?  Several years ago,
+    new conferences were added to NCAA Division I Men's Basketball, so they were obligated to receive a bid in the tournament.  However, the NCAA didn't want to remove any automatic bids they had 
+    already allocated for the tournament.  Thus the First Four was born.  The First Four is comprised of the bottom 4 conference champions (seeded as 16 seeds), and bottom 4 at large champions (seeded as 11 seeds).   Each team in the First Four 
+    must play the other team with the same seed in their region, before moving onto the first round of the tournament.  The first four consists of two games against 11 seeds, and two games against 16 seeds.
+</p>
+<p>March Mathness goes off of a team's KenPom ranking to determine it's seed.  For example, when I write this, Baylor, Gonzaga, Duke, and Villanova are the top four teams on KenPom, so they would 
+    receive 1 seeds in the tournament.  Kansas, West Virginia, Wisconsin, and Texas Tech are the next four, so they would be two seeds.  Four teams for each seed are selected, with the exception being 
+    6 teams for 11 seeds, and 6 teams for 16 seeds, to accomodate the First Four.
+</p>
+<h2>Predicting Game Match Ups</h2>
+<p>
+    To predict the victors of any given head to head matchup, March Mathness utilizes the adjusted points per game scored and adjusted points per game allowed by each team.  For each team, the points scored for that team 
+    and the points allowed by the other team are summed together, and the predicted victor is the team with a higher sum (this is why it's important we periodically update the data).  The percent confidence is generated from 
+    taking the sum of the points scored and opponent points allowed for the winning team, and diving it by the total sum of both teams.  That number is capped at 99.9% because hey, you never know in college basketball.
+</p>
+</div>
+</div>

@@ -1,0 +1,64 @@
+<app-nav></app-nav>
+ <div class="container">
+    <h1 *ngIf="hasFavorites()">{{name}}'s Favorite Teams</h1>
+    <ul class="list-group">
+        <li class="list-group-item" *ngFor="let team of fav_teams">
+            <div class="d-flex flex-row justify-content-between">
+                <div class="d-flex align-items-center justify-content-center">
+                    <img class="card-img-left" src="assets/teams/{{team.name}}.gif" alt="Team Logo">
+                </div>
+                <div class="notimage">
+                    <h4 class="title"><b>{{team.name}}</b></h4>
+                    <div class="d-flex flex-column align-items-baseline stats">
+                        <p class="card-text record"><b>{{getStringConference(team.conference)}}<span *ngIf="team.auto"> Champions</span></b></p>
+                        <p class="info card-text record"><b>Average PPG: </b>{{team.adjo}}</p>
+                        <p class="info card-text record"><b>Average PPG Allowed: </b>{{team.adjd}}</p>
+                        <p class="info card-text record"><b>PPG Difference:</b> {{team.adjem}}</p>
+                        <p class="info card-text record"><b>Record:</b> {{team.wins}} - {{team.losses}}</p>
+                        <p class="info card-text record"><b>Rank:</b> {{team.rank}}</p>
+                        <p *ngIf="team.proj_seed" class="info card-text record">Projected <b>#{{team.proj_seed}}</b> Seed - {{getStringRegion(team.proj_reg)}} Region</p>
+                        <p *ngIf="team.first_four" class="info card-text record"><b>First Four</b></p>
+                    </div>
+                </div>
+                <div class="d-flex align-items-center justify-content-center">
+                    <button href="#" class="btn btn-danger" (click)="remove_from_favorites(team)">Remove</button>
+                </div>
+                <div class="d-flex align-items-center justify-content-center">
+                    <img class="conf_logo" src="assets/conferences/{{team.conference}}.gif" alt="Conference Logo">
+                </div>
+            </div>
+        </li>
+    </ul>
+    <h1>All Teams</h1>
+    <ul class="list-group">
+        <li class="list-group-item" *ngFor="let team of nonfav_teams">
+            <div class="d-flex flex-row justify-content-between">
+                <div class="d-flex align-items-center justify-content-center">
+                    <img class="card-img-left" src="assets/teams/{{team.name}}.gif" alt="Team Logo">
+                </div>
+                <div class="notimage">
+                    <h4 class="title"><b>{{team.name}}</b></h4>
+                    <div class="d-flex flex-column align-items-baseline stats">
+                        <p class="card-text record"><b>{{getStringConference(team.conference)}}<span *ngIf="team.auto"> Champions</span></b></p>
+                        <div>
+                            <p class="info card-text record"><b>Average PPG: </b>{{team.adjo}}</p>
+                            <p class="info card-text record"><b>Average PPG Allowed: </b>{{team.adjd}}</p>
+                            <p class="info card-text record"><b>PPG Difference:</b> {{team.adjem}}</p>
+                            <p class="info card-text record"><b>Record:</b> {{team.wins}} - {{team.losses}}</p>
+                            <p class="info card-text record"><b>Rank:</b> {{team.rank}}</p>
+                            <p *ngIf="team.proj_seed" class="info card-text record">Projected <b>#{{team.proj_seed}}</b> Seed - {{getStringRegion(team.proj_reg)}} Region</p>
+                            <p *ngIf="team.first_four" class="info card-text record"><b>First Four</b></p>
+                        </div>
+                    </div>
+                </div>
+                <div class="d-flex align-items-center justify-content-center">
+                    <button href="#" class="btn btn-outline-danger" (click)="add_to_favorites(team)">Favorite</button>
+                </div>
+                <div class="d-flex align-items-center justify-content-center">
+                    <img class="conf_logo" src="assets/conferences/{{team.conference}}.gif" alt="Conference Logo">
+                </div>
+            </div>
+        </li>
+    </ul>
+</div>
+

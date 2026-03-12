@@ -1,0 +1,404 @@
+<!-- https://codepen.io/aronduby/pen/qliuj?__cf_chl_jschl_tk__=ac8293c0cbf67c4ab6183ed7da3d04960e967b89-1606003126-0-AX-hd_Cclq-Al32r7QL-RBnLPMGRd5-rHWJEdUtV_yQ1QeCfWpjG6DmKWP36fqAeUDV02s_AAi-mxeEI2o775qOYn7u-UWYK20xhx9HErEwWeYvCArBXn5G1UdJfxvphUe7ZtLBylUO4h1qGCcznPa3MAuPgyu1RIFgAizRlba4LH6meim_kXBGxbiOTGm1UZWH0Fyj8hWYdx7tBcDYwUiXHUogA95NB1KzYTpbyhCMA82EwtyAS3HY31ZUj7m0fbYM54HpWP2xXSaYyo_AY11EuN3RLyjkH8lu6K7vUzqo3VxJ5U84nHqRHO35e2Rn0mxyMu9VaJnlJp3BGyO6ftwSVFP1_I6MF6a8S2wj4lGmy0abWU6bs89pKVaPJKWfrWXX_iHiBw4oJPXiA5YeHQDs -->
+<app-nav></app-nav>
+<div class="d-flex justify-content-center">
+    <h4 class="display-3"><b>Field of 64</b></h4>
+</div>
+<div class="container-fluid">
+    <div class="d-flex justify-content-center">
+        <div class="card-deck">
+            <div class="d-flex justify-content-center">
+            <div class="card">
+                <h4 class="display-4"><b>Midwest</b></h4>
+                <main id="tournament">
+                <ul class="round round-1">
+                    <li class="spacer">&nbsp;</li>
+                    
+                    <li class="game game-top">#1 {{midwest_region[0].name}}<span><img height="20px" width="30px" src="assets/teams/{{midwest_region[0].name}}.gif"></span></li>
+                    <li class="game game-spacer">&nbsp;</li>
+                    <li class="game game-bottom ">#16 {{midwest_region[15].name}}<span><img height="20px" width="30px" src="assets/teams/{{midwest_region[15].name}}.gif"></span></li>
+
+                    <li class="spacer">&nbsp;</li>
+                    
+                    <li class="game game-top">#8 {{midwest_region[7].name}}<span><img height="20px" width="30px" src="assets/teams/{{midwest_region[7].name}}.gif"></span></li>
+                    <li class="game game-spacer">&nbsp;</li>
+                    <li class="game game-bottom ">#9 {{midwest_region[8].name}}<span><img height="20px" width="30px" src="assets/teams/{{midwest_region[8].name}}.gif"></span></li>
+
+                    <li class="spacer">&nbsp;</li>
+                    
+                    <li class="game game-top">#5 {{midwest_region[4].name}}<span><img height="20px" width="30px" src="assets/teams/{{midwest_region[4].name}}.gif"></span></li>
+                    <li class="game game-spacer">&nbsp;</li>
+                    <li class="game game-bottom ">#12 {{midwest_region[11].name}}<span><img height="20px" width="30px" src="assets/teams/{{midwest_region[11].name}}.gif"></span></li>
+
+                    <li class="spacer">&nbsp;</li>
+                    
+                    <li class="game game-top">#4 {{midwest_region[3].name}}<span><img height="20px" width="30px" src="assets/teams/{{midwest_region[3].name}}.gif"></span></li>
+                    <li class="game game-spacer">&nbsp;</li>
+                    <li class="game game-bottom ">#13 {{midwest_region[12].name}}<span><img height="20px" width="30px" src="assets/teams/{{midwest_region[12].name}}.gif"></span></li>
+
+                    <li class="spacer">&nbsp;</li>
+                    
+                    <li class="game game-top">#6 {{midwest_region[5].name}}<span><img height="20px" width="30px" src="assets/teams/{{midwest_region[5].name}}.gif"></span></li>
+                    <li class="game game-spacer">&nbsp;</li>
+                    <li class="game game-bottom ">#11 {{midwest_region[10].name}}<span><img height="20px" width="30px" src="assets/teams/{{midwest_region[10].name}}.gif"></span></li>
+
+                    <li class="spacer">&nbsp;</li>
+                    
+                    <li class="game game-top">#3 {{midwest_region[2].name}}<span><img height="20px" width="30px" src="assets/teams/{{midwest_region[2].name}}.gif"></span></li>
+                    <li class="game game-spacer">&nbsp;</li>
+                    <li class="game game-bottom ">#14 {{midwest_region[13].name}}<span><img height="20px" width="30px" src="assets/teams/{{midwest_region[13].name}}.gif"></span></li>
+
+                    <li class="spacer">&nbsp;</li>
+                    
+                    <li class="game game-top">#7 {{midwest_region[6].name}}<span><img height="20px" width="30px" src="assets/teams/{{midwest_region[6].name}}.gif"></span></li>
+                    <li class="game game-spacer">&nbsp;</li>
+                    <li class="game game-bottom ">#10 {{midwest_region[9].name}}<span><img height="20px" width="30px" src="assets/teams/{{midwest_region[9].name}}.gif"></span></li>
+
+                    <li class="spacer">&nbsp;</li>
+                    
+                    <li class="game game-top">#2 {{midwest_region[1].name}}<span><img height="20px" width="30px" src="assets/teams/{{midwest_region[1].name}}.gif"></span></li>
+                    <li class="game game-spacer">&nbsp;</li>
+                    <li class="game game-bottom ">#15 {{midwest_region[14].name}}<span><img height="20px" width="30px" src="assets/teams/{{midwest_region[14].name}}.gif"></span></li>
+
+                    <li class="spacer">&nbsp;</li>
+                </ul>
+                <ul class="round round-2 round2">
+                    <li class="spacer">&nbsp;</li>
+                    
+                    <li class="game game-top winner"></li>
+                    <li class="game game-spacer">&nbsp;</li>
+                    <li class="game game-bottom "></li>
+
+                    <li class="spacer">&nbsp;</li>
+                    
+                    <li class="game game-top winner"></li>
+                    <li class="game game-spacer">&nbsp;</li>
+                    <li class="game game-bottom "></li>
+
+                    <li class="spacer">&nbsp;</li>
+                    
+                    <li class="game game-top "></li>
+                    <li class="game game-spacer">&nbsp;</li>
+                    <li class="game game-bottom winner"></li>
+
+                    <li class="spacer">&nbsp;</li>
+                    
+                    <li class="game game-top "></li>
+                    <li class="game game-spacer">&nbsp;</li>
+                    <li class="game game-bottom winner"></li>
+
+                    <li class="spacer">&nbsp;</li>
+                </ul>		
+                </main>
+            </div>
+            </div>
+            <div class="d-flex justify-content-center">
+            <div class="card">
+                <h4 class="display-4"><b>South</b></h4>
+                <main id="tournament">
+                <ul class="round round-1">
+                    <li class="spacer">&nbsp;</li>
+                    
+                    <li class="game game-top">#1 {{south_region[0].name}}<span><img height="20px" width="30px" src="assets/teams/{{south_region[0].name}}.gif"></span></li>
+                    <li class="game game-spacer">&nbsp;</li>
+                    <li class="game game-bottom ">#16 Winner of First Four<span></span></li>
+
+                    <li class="spacer">&nbsp;</li>
+                    
+                    <li class="game game-top">#8 {{south_region[7].name}}<span><img height="20px" width="30px" src="assets/teams/{{south_region[7].name}}.gif"></span></li>
+                    <li class="game game-spacer">&nbsp;</li>
+                    <li class="game game-bottom ">#9 {{south_region[8].name}}<span><img height="20px" width="30px" src="assets/teams/{{south_region[8].name}}.gif"></span></li>
+
+                    <li class="spacer">&nbsp;</li>
+                    
+                    <li class="game game-top">#5 {{south_region[4].name}}<span><img height="20px" width="30px" src="assets/teams/{{south_region[4].name}}.gif"></span></li>
+                    <li class="game game-spacer">&nbsp;</li>
+                    <li class="game game-bottom ">#12 {{south_region[12].name}}<span><img height="20px" width="30px" src="assets/teams/{{south_region[12].name}}.gif"></span></li>
+
+                    <li class="spacer">&nbsp;</li>
+                    
+                    <li class="game game-top">#4 {{south_region[3].name}}<span><img height="20px" width="30px" src="assets/teams/{{south_region[3].name}}.gif"></span></li>
+                    <li class="game game-spacer">&nbsp;</li>
+                    <li class="game game-bottom ">#13 {{south_region[13].name}}<span><img height="20px" width="30px" src="assets/teams/{{south_region[13].name}}.gif"></span></li>
+
+                    <li class="spacer">&nbsp;</li>
+                    
+                    <li class="game game-top">#6 {{south_region[5].name}}<span><img height="20px" width="30px" src="assets/teams/{{south_region[5].name}}.gif"></span></li>
+                    <li class="game game-spacer">&nbsp;</li>
+                    <li class="game game-bottom ">#11 Winner of First Four<span></span></li>
+
+                    <li class="spacer">&nbsp;</li>
+                    
+                    <li class="game game-top">#3 {{south_region[2].name}}<span><img height="20px" width="30px" src="assets/teams/{{south_region[2].name}}.gif"></span></li>
+                    <li class="game game-spacer">&nbsp;</li>
+                    <li class="game game-bottom ">#14 {{south_region[14].name}}<span><img height="20px" width="30px" src="assets/teams/{{south_region[14].name}}.gif"></span></li>
+
+                    <li class="spacer">&nbsp;</li>
+                    
+                    <li class="game game-top">#7 {{south_region[6].name}}<span><img height="20px" width="30px" src="assets/teams/{{south_region[6].name}}.gif"></span></li>
+                    <li class="game game-spacer">&nbsp;</li>
+                    <li class="game game-bottom ">#10 {{south_region[9].name}}<span><img height="20px" width="30px" src="assets/teams/{{south_region[9].name}}.gif"></span></li>
+
+                    <li class="spacer">&nbsp;</li>
+                    
+                    <li class="game game-top">#2 {{south_region[1].name}}<span><img height="20px" width="30px" src="assets/teams/{{south_region[1].name}}.gif"></span></li>
+                    <li class="game game-spacer">&nbsp;</li>
+                    <li class="game game-bottom ">#15 {{south_region[15].name}}<span><img height="20px" width="30px" src="assets/teams/{{south_region[15].name}}.gif"></span></li>
+
+                    <li class="spacer">&nbsp;</li>
+                </ul>
+                <ul class="round round-2 round2">
+                    <li class="spacer">&nbsp;</li>
+                    
+                    <li class="game game-top winner"></li>
+                    <li class="game game-spacer">&nbsp;</li>
+                    <li class="game game-bottom "></li>
+
+                    <li class="spacer">&nbsp;</li>
+                    
+                    <li class="game game-top winner"></li>
+                    <li class="game game-spacer">&nbsp;</li>
+                    <li class="game game-bottom "></li>
+
+                    <li class="spacer">&nbsp;</li>
+                    
+                    <li class="game game-top "></li>
+                    <li class="game game-spacer">&nbsp;</li>
+                    <li class="game game-bottom winner"></li>
+
+                    <li class="spacer">&nbsp;</li>
+                    
+                    <li class="game game-top "></li>
+                    <li class="game game-spacer">&nbsp;</li>
+                    <li class="game game-bottom winner"></li>
+
+                    <li class="spacer">&nbsp;</li>
+                </ul>
+                </main>
+            </div>
+            </div>
+        <!-- </div>
+        <div class="card-deck"> -->
+            <div class="d-flex justify-content-center">
+            <div class="card">
+                <h4 class="display-4"><b>East</b></h4>
+                <main id="tournament">
+                <ul class="round round-1">
+                    <li class="spacer">&nbsp;</li>
+                    
+                    <li class="game game-top">#1 {{east_region[0].name}}<span><img height="20px" width="30px" src="assets/teams/{{east_region[0].name}}.gif"></span></li>
+                    <li class="game game-spacer">&nbsp;</li>
+                    <li class="game game-bottom ">#16 {{east_region[15].name}}<span><img height="20px" width="30px" src="assets/teams/{{east_region[15].name}}.gif"></span></li>
+
+                    <li class="spacer">&nbsp;</li>
+                    
+                    <li class="game game-top">#8 {{east_region[7].name}}<span><img height="20px" width="30px" src="assets/teams/{{east_region[7].name}}.gif"></span></li>
+                    <li class="game game-spacer">&nbsp;</li>
+                    <li class="game game-bottom ">#9 {{east_region[8].name}}<span><img height="20px" width="30px" src="assets/teams/{{east_region[8].name}}.gif"></span></li>
+
+                    <li class="spacer">&nbsp;</li>
+                    
+                    <li class="game game-top">#5 {{east_region[4].name}}<span><img height="20px" width="30px" src="assets/teams/{{east_region[4].name}}.gif"></span></li>
+                    <li class="game game-spacer">&nbsp;</li>
+                    <li class="game game-bottom ">#12 {{east_region[11].name}}<span><img height="20px" width="30px" src="assets/teams/{{east_region[11].name}}.gif"></span></li>
+
+                    <li class="spacer">&nbsp;</li>
+                    
+                    <li class="game game-top">#4 {{east_region[3].name}}<span><img height="20px" width="30px" src="assets/teams/{{east_region[3].name}}.gif"></span></li>
+                    <li class="game game-spacer">&nbsp;</li>
+                    <li class="game game-bottom ">#13 {{east_region[12].name}}<span><img height="20px" width="30px" src="assets/teams/{{east_region[12].name}}.gif"></span></li>
+
+                    <li class="spacer">&nbsp;</li>
+                    
+                    <li class="game game-top">#6 {{east_region[5].name}}<span><img height="20px" width="30px" src="assets/teams/{{east_region[5].name}}.gif"></span></li>
+                    <li class="game game-spacer">&nbsp;</li>
+                    <li class="game game-bottom ">#11 {{east_region[10].name}}<span><img height="20px" width="30px" src="assets/teams/{{east_region[10].name}}.gif"></span></li>
+
+                    <li class="spacer">&nbsp;</li>
+                    
+                    <li class="game game-top">#3 {{east_region[2].name}}<span><img height="20px" width="30px" src="assets/teams/{{east_region[2].name}}.gif"></span></li>
+                    <li class="game game-spacer">&nbsp;</li>
+                    <li class="game game-bottom ">#14 {{east_region[13].name}}<span><img height="20px" width="30px" src="assets/teams/{{east_region[13].name}}.gif"></span></li>
+
+                    <li class="spacer">&nbsp;</li>
+                    
+                    <li class="game game-top">#7 {{east_region[6].name}}<span><img height="20px" width="30px" src="assets/teams/{{east_region[6].name}}.gif"></span></li>
+                    <li class="game game-spacer">&nbsp;</li>
+                    <li class="game game-bottom ">#10 {{east_region[9].name}}<span><img height="20px" width="30px" src="assets/teams/{{east_region[9].name}}.gif"></span></li>
+
+                    <li class="spacer">&nbsp;</li>
+                    
+                    <li class="game game-top">#2 {{east_region[1].name}}<span><img height="20px" width="30px" src="assets/teams/{{east_region[1].name}}.gif"></span></li>
+                    <li class="game game-spacer">&nbsp;</li>
+                    <li class="game game-bottom ">#15 {{east_region[14].name}}<span><img height="20px" width="30px" src="assets/teams/{{east_region[14].name}}.gif"></span></li>
+
+                    <li class="spacer">&nbsp;</li>
+                </ul>
+                <ul class="round round-2 round2">
+                    <li class="spacer">&nbsp;</li>
+                    
+                    <li class="game game-top winner"></li>
+                    <li class="game game-spacer">&nbsp;</li>
+                    <li class="game game-bottom "></li>
+
+                    <li class="spacer">&nbsp;</li>
+                    
+                    <li class="game game-top winner"></li>
+                    <li class="game game-spacer">&nbsp;</li>
+                    <li class="game game-bottom "></li>
+
+                    <li class="spacer">&nbsp;</li>
+                    
+                    <li class="game game-top "></li>
+                    <li class="game game-spacer">&nbsp;</li>
+                    <li class="game game-bottom winner"></li>
+
+                    <li class="spacer">&nbsp;</li>
+                    
+                    <li class="game game-top "></li>
+                    <li class="game game-spacer">&nbsp;</li>
+                    <li class="game game-bottom winner"></li>
+
+                    <li class="spacer">&nbsp;</li>
+                </ul>	
+                </main>
+            </div>
+            </div>
+            <div class="d-flex justify-content-center">
+            <div class="card">
+                <h4 class="display-4"><b>West</b></h4>
+                <main id="tournament">
+                <ul class="round round-1">
+                    <li class="spacer">&nbsp;</li>
+                    
+                    <li class="game game-top">#1 {{west_region[0].name}}<span><img height="20px" width="30px" src="assets/teams/{{west_region[0].name}}.gif"></span></li>
+                    <li class="game game-spacer">&nbsp;</li>
+                    <li class="game game-bottom ">#16 Winner of First Four<span></span></li>
+
+                    <li class="spacer">&nbsp;</li>
+                    
+                    <li class="game game-top">#8 {{west_region[7].name}}<span><img height="20px" width="30px" src="assets/teams/{{west_region[7].name}}.gif"></span></li>
+                    <li class="game game-spacer">&nbsp;</li>
+                    <li class="game game-bottom ">#9 {{west_region[8].name}}<span><img height="20px" width="30px" src="assets/teams/{{west_region[8].name}}.gif"></span></li>
+
+                    <li class="spacer">&nbsp;</li>
+                    
+                    <li class="game game-top">#5 {{west_region[4].name}}<span><img height="20px" width="30px" src="assets/teams/{{west_region[4].name}}.gif"></span></li>
+                    <li class="game game-spacer">&nbsp;</li>
+                    <li class="game game-bottom ">#12 {{west_region[12].name}}<span><img height="20px" width="30px" src="assets/teams/{{west_region[12].name}}.gif"></span></li>
+
+                    <li class="spacer">&nbsp;</li>
+                    
+                    <li class="game game-top">#4 {{west_region[3].name}}<span><img height="20px" width="30px" src="assets/teams/{{west_region[3].name}}.gif"></span></li>
+                    <li class="game game-spacer">&nbsp;</li>
+                    <li class="game game-bottom ">#13 {{west_region[13].name}}<span><img height="20px" width="30px" src="assets/teams/{{west_region[13].name}}.gif"></span></li>
+
+                    <li class="spacer">&nbsp;</li>
+                    
+                    <li class="game game-top">#6 {{west_region[5].name}}<span><img height="20px" width="30px" src="assets/teams/{{west_region[5].name}}.gif"></span></li>
+                    <li class="game game-spacer">&nbsp;</li>
+                    <li class="game game-bottom ">#11 Winner of First Four<span></span></li>
+
+                    <li class="spacer">&nbsp;</li>
+                    
+                    <li class="game game-top">#3 {{west_region[2].name}}<span><img height="20px" width="30px" src="assets/teams/{{west_region[2].name}}.gif"></span></li>
+                    <li class="game game-spacer">&nbsp;</li>
+                    <li class="game game-bottom ">#14 {{west_region[14].name}}<span><img height="20px" width="30px" src="assets/teams/{{west_region[14].name}}.gif"></span></li>
+
+                    <li class="spacer">&nbsp;</li>
+                    
+                    <li class="game game-top">#7 {{west_region[6].name}}<span><img height="20px" width="30px" src="assets/teams/{{west_region[6].name}}.gif"></span></li>
+                    <li class="game game-spacer">&nbsp;</li>
+                    <li class="game game-bottom ">#10 {{west_region[9].name}}<span><img height="20px" width="30px" src="assets/teams/{{west_region[9].name}}.gif"></span></li>
+
+                    <li class="spacer">&nbsp;</li>
+                    
+                    <li class="game game-top">#2 {{west_region[1].name}}<span><img height="20px" width="30px" src="assets/teams/{{west_region[1].name}}.gif"></span></li>
+                    <li class="game game-spacer">&nbsp;</li>
+                    <li class="game game-bottom ">#15 {{west_region[15].name}}<span><img height="20px" width="30px" src="assets/teams/{{west_region[15].name}}.gif"></span></li>
+
+                    <li class="spacer">&nbsp;</li>
+                </ul>
+                <ul class="round round-2 round2">
+                    <li class="spacer">&nbsp;</li>
+                    
+                    <li class="game game-top winner"></li>
+                    <li class="game game-spacer">&nbsp;</li>
+                    <li class="game game-bottom "></li>
+
+                    <li class="spacer">&nbsp;</li>
+                    
+                    <li class="game game-top winner"></li>
+                    <li class="game game-spacer">&nbsp;</li>
+                    <li class="game game-bottom "></li>
+
+                    <li class="spacer">&nbsp;</li>
+                    
+                    <li class="game game-top "></li>
+                    <li class="game game-spacer">&nbsp;</li>
+                    <li class="game game-bottom winner"></li>
+
+                    <li class="spacer">&nbsp;</li>
+                    
+                    <li class="game game-top "></li>
+                    <li class="game game-spacer">&nbsp;</li>
+                    <li class="game game-bottom winner"></li>
+
+                    <li class="spacer">&nbsp;</li>
+                </ul>		
+                </main>
+            </div>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="d-flex justify-content-center">
+    <h4 class="display-3"><b>First Four</b></h4>
+</div>
+<div class="container-fluid">
+        <div class="d-flex justify-content-center">
+        <div class="card-deck">
+            <div class="d-flex justify-content-center">
+                <div class="card">
+                    <h4 class="display-4"><b>South</b></h4>
+                    <main>
+                        <ul class="round round-1">
+                            <li class="spacer">&nbsp;</li>
+                                
+                            <li class="game game-top">#11 {{south_region[10].name}}<span><img height="20px" width="30px" src="assets/teams/{{south_region[10].name}}.gif"></span></li>
+                            <li class="game game-spacer">&nbsp;</li>
+                            <li class="game game-bottom ">#11 {{south_region[11].name}}<span><img height="20px" width="30px" src="assets/teams/{{south_region[11].name}}.gif"></span></li>
+                            
+                            <li class="spacer">&nbsp;</li>
+                                
+                            <li class="game game-top">#16 {{south_region[16].name}}<span><img height="20px" width="30px" src="assets/teams/{{south_region[16].name}}.gif"></span></li>
+                            <li class="game game-spacer">&nbsp;</li>
+                            <li class="game game-bottom ">#16 {{south_region[17].name}}<span><img height="20px" width="30px" src="assets/teams/{{south_region[17].name}}.gif"></span></li>
+
+                        </ul>
+                    </main>
+                </div>
+            </div>
+            <div class="d-flex justify-content-center">
+                <div class="card">
+                    <h4 class="display-4"><b>West</b></h4>
+                    <main>
+                        <ul class="round round-1">
+                            <li class="spacer">&nbsp;</li>
+                                
+                            <li class="game game-top">#11 {{ff_11west[0].name}}<span><img height="20px" width="30px" src="assets/teams/{{ff_11west[0].name}}.gif"></span></li>
+                            <li class="game game-spacer">&nbsp;</li>
+                            <li class="game game-bottom ">#11 {{ff_11west[1].name}}<span><img height="20px" width="30px" src="assets/teams/{{ff_11west[1].name}}.gif"></span></li>
+                            
+                            <li class="spacer">&nbsp;</li>
+                                
+                            <li class="game game-top">#16 {{ff_16west[0].name}}<span><img height="20px" width="30px" src="assets/teams/{{ff_16west[0].name}}.gif"></span></li>
+                            <li class="game game-spacer">&nbsp;</li>
+                            <li class="game game-bottom ">#16 {{ff_16west[1].name}}<span><img height="20px" width="30px" src="assets/teams/{{ff_16west[1].name}}.gif"></span></li>
+
+                        </ul>
+                    </main>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

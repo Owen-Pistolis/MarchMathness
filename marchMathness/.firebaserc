@@ -1,0 +1,11 @@
+{
+  "targets": {
+    "espyn-77e77": {
+      "hosting": {
+        "marchMathness": [
+          "espyn-77e77"
+        ]
+      }
+    }
+  }
+}

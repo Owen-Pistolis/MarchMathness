@@ -1,0 +1,12 @@
+.team {
+    display: flex;
+    justify-content: space-between;
+}
+
+.body {
+    color: #015BB9;
+}
+
+.btn {
+    margin: .5rem;
+}

@@ -1,0 +1,16 @@
+<app-nav></app-nav>
+<div class="container body d-flex align-items-center justify-content-center">
+    <div [ngSwitch]="authed">
+        <h3 *ngSwitchCase="true">Hello, {{ user?.displayName }}.</h3>
+        <h3 *ngSwitchCase="false">Please log in to your Google account.</h3>
+        <button *ngSwitchCase="false" (click)="loginGoogle()" type="button" class="btn btn-primary child">
+            Login with Google
+        </button>
+        <button *ngSwitchCase="true" (click)="logout()" type="button" class="btn btn-primary child">
+            Sign out
+        </button>
+        <button (click)="goHome()" type="button" class="btn btn-primary child">
+            Go Home.
+        </button>
+    </div>
+</div>

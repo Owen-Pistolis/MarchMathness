@@ -1,0 +1,43 @@
+.title{
+    display:block;
+    margin-bottom:0px;
+    text-align: center;
+    font-size:18px;
+    color:black;
+    text-decoration: underline;
+}
+.form{
+    margin-top: 50px;
+    text-align: center;
+}
+.record{
+    display:block;
+    text-align: center;
+    margin-bottom: 0px;
+    font-size:14px;
+    color:black;
+}
+.stats {
+    margin: auto;
+    width: 75%;
+}
+.notimage{
+    width:35%;
+    /* background-color:lightgray; */
+    float:flex;
+    display: block;
+    margin-left: none;
+}
+
+.content {
+    margin-top: 5rem;
+}
+
+.winner {
+    text-align: center;
+}
+@media (max-width: 770px) {                  
+    #stats {
+       display: none;
+    }
+ }
